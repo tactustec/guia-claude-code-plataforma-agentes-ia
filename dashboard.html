@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgenteFlow - Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #F3F4F6;
+            color: #1A1A1A;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .metric-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .metric-value { font-size: 2rem; font-weight: 700; color: #00BFA6; }
+        .metric-label { font-size: 0.875rem; color: #6B7280; }
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-collapse: collapse;
+        }
+        th, td { padding: 1rem; text-align: left; border-bottom: 1px solid #F3F4F6; }
+        th { background: #F8FAFC; font-weight: 600; }
+        tr:hover { background: #F8FAFC; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AgenteFlow Dashboard</h1>
+            <div>Bio Renew</div>
+        </div>
+
+        <div class="metrics">
+            <div class="metric-card">
+                <div class="metric-value">247</div>
+                <div class="metric-label">Leads atendidos</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">92%</div>
+                <div class="metric-label">Taxa de resposta</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">R$8.5k</div>
+                <div class="metric-label">Receita gerada</div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Data/Hora</th>
+                    <th>Mensagem</th>
+                    <th>Resposta</th>
+                    <th>Resultado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>11/12 08:30</td>
+                    <td>Olá, estou com interesse...</td>
+                    <td>Lia</td>
+                    <td style="color: #10B981;">✓ Agendado</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
+
+---

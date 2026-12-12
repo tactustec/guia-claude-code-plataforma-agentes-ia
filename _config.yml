@@ -1,0 +1,6 @@
+# GitHub Pages - HTML only
+exclude: []
+include:
+  - index.html
+  - dashboard.html
+  - templates
