@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgenteFlow - Agentes de IA para Negócios</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #FFFFFF;
+            color: #111827;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #E5E7EB;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #00BFA6, #008E78);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        nav a {
+            text-decoration: none;
+            color: #6B7280;
+            margin-left: 2rem;
+            transition: color 0.2s;
+        }
+        nav a:hover { color: #00BFA6; }
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+        }
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            background: linear-gradient(90deg, #00BFA6, #008E78);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        .subtitle { color: #6B7280; font-size: 1.25rem; margin-bottom: 2rem; }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-primary { background: #00BFA6; color: white; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,195,166,0.3); }
+        .features { display: grid; gap: 2rem; margin-top: 4rem; }
+        .feature-card {
+            background: #FFFFFF;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #F3F4F6;
+        }
+        .feature-card h3 { color: #00BFA6; margin-bottom: 1rem; }
+        .cta {
+            background: #00BFA6;
+            color: white;
+            padding: 3rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        .footer {
+            padding: 2rem;
+            background: #F9FAFB;
+            text-align: center;
+            color: #6B7280;
+        }
+        @media (max-width: 768px) {
+            .header { flex-direction: column; text-align: center; }
+            nav a { margin-left: 0; margin-right: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">AgenteFlow</div>
+            <nav>
+                <a href="#solucoes">Soluções</a>
+                <a href="#precos">Preços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1>Agentes de IA que realmente entregam valor</h1>
+            <p class="subtitle">Automatize atendimentos, qualifique leads e aumente receita com agentes especialistas</p>
+            <div class="cta-container">
+                <a href="#solucoes" class="btn btn-primary">Ver Funcionalidades</a>
+                <a href="/dashboard.html" class="btn">Dashboard</a>
+            </div>
+        </section>
+
+        <section id="solucoes" class="features">
+            <div class="feature-card">
+                <h3>Orquestrador Otto</h3>
+                <p>Classe os leads, direciona para os agentes certos e acompanha resultados.</p>
+            </div>
+            <div class="feature-card">
+                <h3>SDR Lia</h3>
+                <p>Atende leads no WhatsApp 24h, qualifica e agenda consultas.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Vera Diagnóstico</h3>
+                <p>Identifica gargalos e recomenda soluções personalizadas.</p>
+            </div>
+        </section>
+
+        <section id="precos" class="cta">
+            <h2>Preços acessíveis para qualquer negócio</h2>
+            <p>Acesso à nossa plataforma de agentes de IA com suporte dedicado</p>
+            <a href="#" class="btn" style="background: white; color: #00BFA6; margin-top: 1rem;">Começar Agora</a>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 AgenteFlow. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
