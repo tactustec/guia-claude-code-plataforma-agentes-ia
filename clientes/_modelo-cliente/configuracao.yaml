@@ -1,0 +1,26 @@
+# Configuração do Cliente
+# Copie para clientes/NOME-CLIEENTE/ antes de customizar
+
+# Canais ativos
+canais:
+  - whatsapp
+  - email
+  - instagram
+
+# Agentes ativos
+agentes:
+  - orquestrador
+  - sdr-whatsapp
+
+# Limites
+limites:
+  custo_ia_mensal_max: 100
+  horarios_atendimento: "09:00-18:00"
+  conversas_mensal_max: 500
+
+# Aprovações necessárias
+aprovacoes:
+  - cobranca
+  - desconto > 10%
+  - contrato
+  - envio_massa
